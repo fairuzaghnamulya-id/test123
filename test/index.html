@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Website Tanpa JavaScript</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+        }
+        nav ul {
+            list-style-type: none;
+            padding: 0;
+            margin: 0;
+            background-color: #333;
+            text-align: center;
+        }
+        nav ul li {
+            display: inline;
+            margin-right: 20px;
+        }
+        nav ul li a {
+            color: white;
+            text-decoration: none;
+            padding: 10px 20px;
+            display: inline-block;
+        }
+        nav ul li a:hover {
+            background-color: #575757;
+        }
+        section {
+            height: 100vh;
+            padding: 20px;
+            color: white;
+            display: none;
+        }
+        #home:target, #about:target, #contact:target {
+            display: block;
+        }
+        #home {
+            background-color: #4CAF50; /* Green */
+        }
+        #about {
+            background-color: #2196F3; /* Blue */
+        }
+        #contact {
+            background-color: #f44336; /* Red */
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Navigasi -->
+    <nav>
+        <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+
+    <!-- Halaman 1: Home -->
+    <section id="home">
+        <h2>Home</h2>
+        <p>Selamat datang di halaman Home. Ini adalah bagian pertama dari website.</p>
+    </section>
+
+    <!-- Halaman 2: About -->
+    <section id="about">
+        <h2>About</h2>
+        <p>Ini adalah halaman About. Di sini kamu bisa mengetahui lebih banyak tentang saya atau website ini.</p>
+    </section>
+
+    <!-- Halaman 3: Contact -->
+    <section id="contact">
+        <h2>Contact</h2>
+        <p>Ini adalah halaman Contact. Kamu bisa menghubungi saya di sini.</p>
+    </section>
+
+</body>
+</html>
